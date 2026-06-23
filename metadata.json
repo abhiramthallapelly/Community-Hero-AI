@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero AI",
+  "description": "An AI-powered civic intelligence platform that enables citizens to report, verify, track, and resolve local community issues using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
